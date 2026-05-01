@@ -27,8 +27,7 @@ export default function Hero() {
         <img
           src="/images/backgroundbueno.png"
           alt="D'Marcos Peluquería Canina Madrid"
-          className="w-full h-full object-cover object-center"
-          style={{ objectPosition: 'center 30%' }}
+          className="w-full h-full object-cover object-[68%_30%] md:object-[center_30%]"
           loading="eager"
         />
         {/* Overlay gradiente suave */}
