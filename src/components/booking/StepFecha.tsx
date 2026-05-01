@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
-import { addMonths, format, startOfMonth, endOfMonth, eachDayOfInterval, isSameDay, isToday, isBefore, startOfDay, getDay } from 'date-fns'
+import { addMonths, format, startOfMonth, endOfMonth, eachDayOfInterval, isToday, isBefore, startOfDay, getDay } from 'date-fns'
 import { es } from 'date-fns/locale'
 
 interface Props {

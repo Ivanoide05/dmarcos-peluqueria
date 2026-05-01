@@ -36,9 +36,10 @@ export default function CalendarioMensual({ bookings, onDaySelect, selectedDate 
 
   const toDateStr = (day: number) => `${year}-${String(month + 1).padStart(2,'0')}-${String(day).padStart(2,'0')}`
 
-  const cells = Array.from({ length: firstDow }, () => null).concat(
-    Array.from({ length: daysInMonth }, (_, i) => i + 1)
-  )
+  const cells: (number | null)[] = [
+    ...Array.from({ length: firstDow }, () => null),
+    ...Array.from({ length: daysInMonth }, (_, i) => i + 1),
+  ]
 
   // Pad to complete last row
   while (cells.length % 7 !== 0) cells.push(null)
